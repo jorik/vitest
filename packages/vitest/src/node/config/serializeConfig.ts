@@ -147,6 +147,7 @@ export function serializeConfig(
         fileParallelism: browser.fileParallelism,
         ui: browser.ui,
         viewport: browser.viewport,
+        connectTimeout: browser.connectTimeout,
         screenshotFailures: browser.screenshotFailures,
         locators: {
           testIdAttribute: browser.locators.testIdAttribute,

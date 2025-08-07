@@ -110,6 +110,7 @@ export interface SerializedConfig {
     isolate: boolean
     fileParallelism: boolean
     ui: boolean
+    connectTimeout: number | undefined
     viewport: {
       width: number
       height: number
